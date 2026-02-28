@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business solutions</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    background:#111827;
+    color:white;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:#3b82f6;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#3b82f6;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:150px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:12px 28px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    margin:5px;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#3b82f6;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#2563eb;
+}
+
+/* Sections */
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.section-title{
+    font-size:32px;
+    margin-bottom:50px;
+}
+
+/* Services */
+.services{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:320px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+    color:#3b82f6;
+}
+
+/* About */
+.about{
+    background:white;
+}
+
+.about img{
+  width:650px;
+height:550px;
+}
+
+/* Contact */
+.contact{
+    background:#1f2937;
+    color:white;
+}
+
+.contact form{
+    max-width:400px;
+    margin:auto;
+}
+
+.contact input, .contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:6px;
+    border:none;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .hero h1{
+        font-size:32px;
+    }
+}
+/* New About Section Style */
+.about-new{
+    padding:100px 20px;
+    background:#c9c0c0;
+}
+
+.about-wrapper{
+    max-width:20000px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+
+    
+   .about-img img{
+    width:100%;
+    max-width:650px;
+    height:auto;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(28, 28, 28, 0.15);
+}
+
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    font-size:34px;
+    margin-bottom:20px;
+    color:#0f1113;
+}
+
+.about-text p{
+    margin-bottom:25px;
+    color:#555;
+    line-height:1.6;
+}
+
+.about-highlights{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.highlight{
+    background:#f3f4f6;
+    padding:15px 20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.highlight:hover{
+    background:#128ee0;
+    transform:translateX(5px);
+}
+
+.highlight h4{
+    margin-bottom:5px;
+    color:#3b82f6;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .about-wrapper{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Digital Solutions</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>We Build Digital Solutions</h1>
+    <p>Helping businesses grow with modern technology & smart strategies</p>
+    <button class="btn btn-primary">Get Started</button>
+</div>
+
+<section>
+    <h2 class="section-title">Our Services</h2>
+    <div class="services">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" alt="Web Development">
+            <div class="card-content">
+                <h3>Web Development</h3>
+                <p>High-performance websites and scalable web applications.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="App Development">
+            <div class="card-content">
+                <h3>App Development</h3>
+                <p>Modern mobile apps designed for Android and iOS platforms.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Digital Marketing">
+            <div class="card-content">
+                <h3>Digital Marketing</h3>
+                <p>SEO, branding, and digital campaigns that grow your business.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about-new">
+    <div class="about-wrapper">
+
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Digital Team">
+        </div>
+
+        <div class="about-text">
+            <p>
+        Hi,I"M <strong>siva</strong>, we specialize in delivering 
+        innovative and scalable digital solutions that help businesses thrive 
+        in a fast-changing digital world.
+    </p>
+
+    <p>
+        Our expertise spans web development, mobile applications, 
+        cloud-based systems, and digital transformation strategies. 
+        We combine technology, creativity, and data-driven insights 
+        to build solutions that drive measurable growth.
+    </p>
+
+    <p>
+        From startups to established enterprises, we design and develop 
+        custom platforms that improve efficiency, enhance customer experience, 
+        and increase business performance.
+    </p>
+
+    <p>
+        Our mission is simple — to empower businesses with smart, 
+        secure, and future-ready digital technologies.
+    </p>
+
+
+            <div class="about-highlights">
+                <div class="highlight">
+                    <h4>🚀 Innovation Driven</h4>
+                    <p>We use cutting-edge technologies to build future-ready platforms.</p>
+                </div>
+
+                <div class="highlight">
+                    <h4>🔒 Secure & Scalable</h4>
+                    <p>Enterprise-level security with scalable architecture.</p>
+                </div>
+
+                <div class="highlight">
+                    <h4>📊 Growth Focused</h4>
+                    <p>Solutions designed to improve performance and business ROI.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section class="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button class="btn btn-primary">Send Message</button>
+    </form>
+</section>
+
+
+<footer>
+    © 2026 siva| All Rights Reserved
+</footer>
+
+</body>
+</html>
